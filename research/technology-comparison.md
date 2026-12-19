@@ -16,7 +16,7 @@ Next.js + TypeScript follows from the need to deliver a coherent UI, typed valid
 
 | Alternative | Strengths | Risks | Decision |
 |---|---|---|---|
-| PostgreSQL (managed or local) | Relational links fit campaigns and variants; strong constraints | Requires schema migrations | **Chosen baseline** |
+| NocoDB | Relational links fit campaigns and variants; strong constraints | Requires schema migrations | **Chosen baseline** |
 | Firebase/Firestore | Fast setup and realtime features | Weaker relational modelling for this domain | Alternative |
 | SQLite | Very fast local demo and simple backup | Less suitable for multi-user deployment | Alternative for development/tests |
 
