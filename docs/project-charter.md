@@ -2,12 +2,14 @@
 
 ## Project identity
 
-**Title:** AvatarAd Studio: a campaign-oriented digital-avatar advertising platform  
+**Title:** Development of a Digital Avatar Platform for Advertising Video Production and Campaign Personalization
 **Student:** Karina Anvarbekova  
-**Supervisor:** To be confirmed by the instructor  
+**Supervisor:** Shyngys Alshynov
 **Course:** Capstone Project (CP 2026), 6B06102 Software Engineering  
-**Duration:** 10 teaching weeks; engineering budget: 150 hours  
 
 ## Problem statement
 
-Small marketing teams and content creators can already generate avatar videos in several commercial tools, but a campaign is usually treated as a sequence of isolated videos. Users still need to manually keep track of audience versions, scripts, languages, brand settings, pronunciation corrections, approval status and the disclosure of an artificial presenter. This makes repeatable campaign production harder to review and increases the risk of inconsistent or unapproved variants.
+  Advertising creators need to produce multiple versions of promotional videos for different audiences, products and languages. Digital avatar platforms already support video generation, but the practical workflow also involves repeated revisions, brand consistency, pronunciation correction and approval. My interest in this problem developed during my internship at Astana Hub, where work related to public relations involved repeated content creation and adaptation.
+  The project focuses on improving the advertising workflow around existing avatar technologies rather than developing a new AI video generation model. The platform will capture a campaign brief, prepare editable advertising copy, a textual visual concept and avatar-video script, then organize audience/language variants and approved generation requests.
+<img width="468" height="195" alt="image" src="https://github.com/user-attachments/assets/2306d035-ec8a-4537-a473-3581e16b2afe" />
+
