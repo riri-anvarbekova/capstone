@@ -26,7 +26,6 @@ The supplied study adds exploratory evidence from 116 retained survey records an
 
 ## References
 
-Full IEEE-style entries and working URLs are retained in `Final_Article_Anvarbekova.docx` supplied by the user. The key DOI-backed entries are reproduced below.
 
 [1] Z. O’Leary, *The Essential Guide to Doing Your Research Project*, 3rd ed. SAGE, 2017.  
 [2] D. Belanche, L. V. Casaló, and M. Flavián, “Human versus virtual influences, a comparative study,” *Journal of Business Research*, vol. 173, 2024, doi: 10.1016/j.jbusres.2023.114493.  
