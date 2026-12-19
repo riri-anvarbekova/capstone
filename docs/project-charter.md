@@ -3,8 +3,11 @@
 ## Project identity
 
 **Title:** Development of a Digital Avatar Platform for Advertising Video Production and Campaign Personalization
-**Student:** Karina Anvarbekova  
+
+**Student:** Karina Anvarbekova 
+
 **Supervisor:** Shyngys Alshynov
+
 **Course:** Capstone Project (CP 2026), 6B06102 Software Engineering  
 
 ## Problem statement
