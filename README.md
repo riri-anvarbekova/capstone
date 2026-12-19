@@ -1,28 +1,77 @@
-# AvatarAd Studio — Capstone Project
+# Development of a Digital Avatar Platform for Advertising Video Production and Campaign Personalization
 
-Capstone project for CP 2026, 6B06102 Software Engineering.
+## Project overview
 
-AvatarAd Studio is a focused web platform for creating and reviewing advertising videos with AI-generated presenters. The proposed MVP helps a marketer create reusable campaign variants by changing the audience, script, language, avatar and brand settings while keeping the campaign structure traceable.
+This diploma project investigates how existing AI avatar-video platforms could better support scalable and personalized advertising campaigns. The project will review relevant literature, compare selected platforms against advertising needs, and use the findings to define and prioritize design requirements. A Figma prototype will illustrate a proposed campaign workflow.
 
-## PA1 package
+The project focuses on advertising-oriented platform requirements and design. It is not an effort to build a general AI video generator from scratch.
 
-- [PA1 report](report/PA1_Report.md)
-- [Project charter](docs/project-charter.md)
-- [Scope and success criteria](docs/scope-and-success-criteria.md)
-- [Literature review and analysis table](research/literature-review.md)
-- [Existing-system comparison](research/existing-system-comparison.md)
-- [Technology comparison](research/technology-comparison.md)
-- [Evidence register](research/evidence-register.md)
-- [Task board](tasks/task-board.md)
+## Problem
 
-## Repository evidence
+Existing AI avatar and video platforms provide capabilities such as talking avatars, video generation, and localization. However, advertising campaigns can also require campaign personalization and versioning, product–avatar fit, and clear disclosure and trust considerations. The project examines how well selected platforms support these needs and what improvements should be considered.
 
-This repository contains the planning and evidence artefacts required for PA1. Raw survey responses and personal data are intentionally not committed. The survey findings reproduced here come from the supplied final article and are aggregated.
+## Research question
 
-## Project status
+What design requirements can be identified to improve existing AI avatar video platforms for scalable advertising video production and campaign personalization?
 
-PA1 planning baseline. The repository is ready for review and for the exact submitted tag `pa1` after the team confirms the supervisor, team membership, interview evidence and final repository URL.
+## Aim and expected outcomes
 
-## Local development
+The aim is to identify design requirements for improving avatar-video platforms for advertising use.
 
-The implementation is intentionally not claimed as complete in PA1. The next implementation increment should create the web shell, domain model, provider interface and a testable campaign-variant workflow.
+Expected outcomes:
+
+- A literature review relevant to digital avatars, advertising, personalization, and trust.
+- A comparison of selected avatar and video platforms using defined criteria.
+- A prioritized set of design requirements and acceptance criteria.
+- A prototype illustrating the proposed advertising workflow.
+- A verification and evaluation plan.
+
+## Target users
+
+The proposed design is intended to support advertising and marketing teams that need to create and manage personalized advertising videos.
+
+## Scope
+
+The project focuses on comparing selected existing platforms and identifying their strengths, limitations, and advertising-specific design requirements. The comparison considers needs such as personalization, localization, scalability, campaign versioning, product–avatar fit, disclosure, and viewer trust.
+
+The project does not aim to build a general-purpose AI video generator from scratch. The prototype communicates the proposed design; it should not be understood as a production-ready platform.
+
+## Team and responsibilities
+
+| Team member          | Responsibilities                                                                                        |
+| -------------------- | ------------------------------------------------------------------------------------------------------- |
+| Fariza Ismagambetova | Requirements specification, design, verification and evaluation planning, project management, and risks |
+| Karina Anvarbekova   | Project proposal, literature review, existing-platform comparison, and technology comparison            |
+| Supervisor           | [Shyngys Alshynov]                                                                                       |
+
+## Current status
+
+As of 24 October 2026, the project is in the analysis and design stage. The repository contains planning and research materials and a prototype link. 
+
+## Platforms and technologies
+
+Platforms being considered for analysis include Synthesia, HeyGen, D-ID, and Colossyan. Sora and Runway may be considered as general AI video comparators. These are platforms being analyzed, not necessarily technologies selected to implement this project.
+
+Prototype/design tool: Figma.
+
+Software technologies selected for any implementation or evaluation work: [Add the team’s final choices from the technology comparison. Do not guess.]
+
+## Project materials
+
+- Proposal and scope: `docs/proposal-and-scope/`
+- Literature review: `docs/literature-review/`
+- Platform comparison: `docs/platform-comparison/`
+- Technology comparison: `docs/technology-comparison/`
+- Requirements and acceptance criteria: `docs/requirements/`
+- Verification and evaluation plan: `docs/verification-and-evaluation/`
+- Project management and risks: `docs/project-management/`
+- Editable diagrams and exports: `diagrams/`
+
+## Prototype
+
+[Figma prototype — Campaign Studio](https://www.figma.com/design/1rCXy2L5dNguNLDsJG7KvV/Campaign-Studio---Diploma-Project-Visuals?node-id=0-1&t=JfvoJJjQxbcR5OSR-1)
+
+## Project planning
+
+YouTrack project: https://anvarbekovakarina.youtrack.cloud/agiles/204-1/current
+
