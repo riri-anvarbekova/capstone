@@ -41,4 +41,4 @@ One authenticated-or-local demo user can create one campaign, derive three audie
 
 ## Evidence gap to close
 
-The supplied materials contain an aggregated survey of 116 retained records and an official-page comparison of four tools. They do not contain verified notes from 3–5 user discussions or a signed client agreement. Those items must be added to `research/user-discussions.md` before submission; no interviews or client statements should be invented.
+The supplied materials contain an aggregated survey of 116 retained records and an official-page comparison of four tools
